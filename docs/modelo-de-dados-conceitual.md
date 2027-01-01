@@ -18,7 +18,8 @@ Derivadas dos módulos do catálogo:
 
 - Identificadores estáveis e histórico de alterações (auditoria).
 - Dados pessoais minimizados, com base legal, retenção e controle de acesso (LGPD).
-- Referências a outros sistemas por identificador e API, sem duplicar cadastros mestres.
+- Tabelas no esquema `rh_ia`. Cadastros mestres lidos do esquema `comum`, sem cópia.
+- Dados de outro sistema por identificador e API. Nunca gravar no esquema dele.
 - Estados e transições explícitos para processos com prazo ou decisão administrativa.
 - Exportação em formatos abertos quando a informação for pública.
 
